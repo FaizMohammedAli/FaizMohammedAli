@@ -1,15 +1,37 @@
-Hello World!<img src="https://camo.githubusercontent.com/35d3d11359a49bf12aebb834cc13fd81b95eff4e/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="25" height="25" /><br/>
+# Hello, World! I'm Faiz 👋
 
-I'm Faiz, currently working as a Data Engineer @ Tata Consultancy Services, India❤️, A former graduate from 🔭[@TCE](https://www.tce.edu/). Beside's programming, I enjoy eating food, traveling, marketing and networking with people.<br/>
+### Strategy × AI × Transformation
 
-<img align="right" alt="GIF" src="https://media4.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="410" height="300" />
+**Business instinct. Engineering curiosity. Entrepreneurial mindset.**
 
-**Talking about Personal Stuffs:**<br/>
-- 🌱 I’m currently learning Machine Learning for IOT;<br/>
-- 👯 I’m looking to collaborate with fellow techies / business savvy people who are passionate about Digital Entrepreneurship;<br/>
-- 💻 Occasionaly, I participate in Entrepreneurial events;<br/>
-- 💬 Ask me about: #DataScience #ArtificialIntelligence #Education #entrepreneurship #marketing #sales;<br/>
-- 📫 How to reach me: [@FaizMohammedAli](https://www.linkedin.com/in/faizmohammedali/);<br/>
-- 😄 Pronouns: Faazii;<br/>
-- ⚡ Fun fact: I love to learn new things, and I embrace my inner nerd;🤓</br>
-- 📄 [My Curriculum Vitae](https://github.com/FaizMohammedAli/FaizMohammedAli/blob/main/CV_Faiz.pdf);
+Currently driving AI transformation initiatives at **Publicis Sapient**, I operate at the intersection of business strategy, artificial intelligence and technology — turning emerging possibilities into meaningful business outcomes.
+
+My journey across engineering, strategy, growth and enterprise transformation has shaped my perspective on innovation, leadership and solving complex problems.
+
+### 🚀 What Drives Me
+
+- 🧠 AI Strategy & Enterprise Transformation
+- 🤖 Agentic AI & Intelligent Ecosystems
+- 💡 Strategic Innovation & Emerging Technologies
+- 💻 Vibe Coding & AI-powered Product Development
+- 🎯 Business Strategy & Organisational Transformation
+- 🛡️ Responsible AI & Governance
+- 🌱 Digital Entrepreneurship & Venture Building
+
+### 🌍 A Little More About Me
+
+- 🔭 Curious about what's next in technology and business.
+- 📈 Fascinated by entrepreneurship, economics and financial markets.
+- 🤝 Love connecting with innovators, entrepreneurs and curious minds.
+- ❤️ Passionate about education, volunteering and mentorship.
+- ✈️ Enjoy travelling, discovering cultures and exploring great food.
+- ⚡ Lifelong learner who proudly embraces his inner nerd. 🤓
+
+### 📫 Let's Connect
+
+- 🌐 [Personal Website](https://faizmohammedali.com/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/faizmohammedali/)
+
+---
+
+**Think strategically. Build intelligently. Lead with purpose.** 🚀
